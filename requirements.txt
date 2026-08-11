@@ -1,0 +1,24 @@
+# Web Uygulaması Gereksinimleri
+fastapi
+uvicorn
+pydantic
+jinja2
+chromadb
+
+# NLP ve Model Gereksinimleri
+torch
+transformers
+sentence-transformers
+datasets
+evaluate
+
+# Veri Bilimi ve Görselleştirme
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+
+# Jupyter Notebook
+jupyter
+ipykernel

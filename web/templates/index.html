@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Türkçe Duygu Analizi | Yapay Zeka</title>
+    <meta name="description" content="Gelişmiş yapay zeka modeli ile Türkçe metinlerin duygu analizini yapın.">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <div class="container">
+        <div class="glass-panel">
+            <h1>Duygu Analizi</h1>
+            <p class="subtitle">Türkçe metinlerinizin pozitif, negatif veya nötr olduğunu anında keşfedin.</p>
+            
+            <div class="input-group">
+                <input type="text" id="text-input" placeholder="Bir cümle yazın ve Enter'a basın..." autocomplete="off">
+                <div class="submit-hint">
+                    <span class="key-icon">↵</span> Enter
+                </div>
+            </div>
+
+            <div id="loader" class="loader"></div>
+
+            <div id="result-container" class="result-container">
+                <div id="sentiment-badge" class="sentiment-badge">Sonuç</div>
+                
+                <div class="confidence-bar-bg">
+                    <div id="confidence-bar" class="confidence-bar"></div>
+                </div>
+                <div class="confidence-text">
+                    <span>Güven Skoru</span>
+                    <span id="confidence-value">%0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
